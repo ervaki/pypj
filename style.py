@@ -107,6 +107,53 @@ input[type=number] { direction: ltr; text-align: left; }
 }
 .hero h1 { color: #fff; margin: 0; font-size: 1.8rem; }
 .hero p { color: rgba(255, 255, 255, 0.90); margin: 6px 0 0 0; }
+
+/* مخفی کردن متن «Press Enter to submit form» */
+[data-testid="InputInstructions"] { display: none; }
+
+/* فاصله‌ی مناسب بین برچسب‌ها و فیلدها */
+[data-testid="stWidgetLabel"] { margin-bottom: 6px; }
+[data-testid="stWidgetLabel"] p { line-height: 1.8; }
+[data-testid="stSidebar"] [data-testid="stForm"] [data-testid="stVerticalBlock"] { gap: 1rem; }
+
+/* اندازه‌ی کلی متن */
+html { font-size: 18px; }
+.stApp p, .stApp label, .stMarkdown p { font-size: 1.05rem; }
+[data-testid="stWidgetLabel"] p { font-size: 1.05rem; font-weight: 600; }
+input, textarea, [data-baseweb="select"] { font-size: 1.05rem !important; }
+[data-testid="stMetricLabel"] p { font-size: 1.05rem; }
+[data-testid="stMetricValue"] { font-size: 1.9rem; }
+.stApp h2 { font-size: 1.6rem; font-weight: 700; }
+.stApp h3 { font-size: 1.35rem; font-weight: 700; }
+[data-testid="stSidebar"] h2 { font-size: 1.35rem; }
+
+/* تب‌های اصلی: بزرگ و پررنگ */
+.stTabs [data-baseweb="tab-list"] {
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 16px;
+  padding: 8px;
+}
+.stTabs [data-baseweb="tab"] {
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+  padding: 14px 28px !important;
+  border-radius: 12px !important;
+  color: #CBD5E1;
+  background: transparent;
+  height: auto;
+}
+.stTabs [data-baseweb="tab"] p { font-size: 1.25rem !important; font-weight: 700 !important; }
+.stTabs [data-baseweb="tab"]:hover { background: rgba(255, 255, 255, 0.08); color: #FFFFFF; }
+.stTabs [aria-selected="true"] {
+  background: linear-gradient(135deg, #8B5CF6, #06B6D4) !important;
+  color: #FFFFFF !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  .stTabs [data-baseweb="tab-list"] { overflow: visible !important; }
+}
+.stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"] { display: none; }
 </style>
 """
 

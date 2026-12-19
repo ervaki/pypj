@@ -60,7 +60,7 @@ st.markdown(
 st.sidebar.header("➕ ثبت هزینه‌ی جدید")
 
 with st.sidebar.form("expense_form", clear_on_submit=True):
-    date = st.text_input("تاریخ (شمسی)", value=today_jalali(), help="مثال: 1405-08-20")
+    date = st.text_input("تاریخ", value=today_jalali(), help="مثال: 1405-08-20")
     category = st.selectbox("دسته‌بندی", CATEGORIES)
     amount = st.number_input("مبلغ (تومان)", min_value=0, step=1000)
     description = st.text_input("توضیحات (اختیاری)")
@@ -126,6 +126,9 @@ with tab_list:
             "description": "توضیحات",
         }
     )
+    # ترتیب از راست به چپ: تاریخ، دسته، مبلغ، توضیحات
+    # (جدول چپ‌به‌راست کشیده می‌شه، پس برعکس می‌دیم)
+    df = df[["توضیحات", "مبلغ", "دسته", "تاریخ"]]
     st.dataframe(df, use_container_width=True, hide_index=True)
 
 with tab_analysis:
